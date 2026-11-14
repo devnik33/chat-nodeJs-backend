@@ -1,10 +1,9 @@
-# Chat Backend — MySQL + Firestore + Socket.IO
+# Chat Backend — MySQL + Firestore
 
 A 1:1 chat backend in **Node.js + TypeScript (strict)**.
 
 - **MySQL**: users and chats (who is in which chat)
 - **Firebase Firestore**: messages, read receipts, last-seen pointers
-- **Socket.IO**: real-time delivery of new messages, read receipts and last-seen updates
 
 ---
 
